@@ -1,29 +1,43 @@
-# Programming Practice
+# test
 
 [English](README.md) | [日本語](README.ja.md)
 
-Basic Go and Java exercises with Java solution examples, plus small JavaScript and Python files and an Azure deployment template.
+A test environment (sandbox) for trying out code, tools and workflows. It is not a product or a library: files may be changed, broken or removed at any time.
 
-## Exercises
+The repository is public, so do not commit credentials, personal data or anything else that should stay private.
 
-Go and Java exercises cover integer arithmetic, conditions, loops, slices or arrays, student records, averages, and division-by-zero handling. `AnswerJava.java` contains Java solution examples.
+## Contents
+
+| File | What it is | State |
+| --- | --- | --- |
+| [test.go](test.go) | Go exercises 1–6 | Already implemented, although the exercise comments remain |
+| [Test.java](Test.java) | Java exercises 1–8 | Unsolved: methods return placeholder values |
+| [AnswerJava.java](AnswerJava.java) | Solutions to the Java exercises | Implemented |
+| [AnswerJava.class](AnswerJava.class), [AnswerJava$Student.class](AnswerJava$Student.class) | Compiled Java output | Build artifacts kept in the repository |
+| [test.js](test.js) | A function returning the number of days between two dates | Defines the function only, so running it prints nothing |
+| [test.py](test.py) | A Two Sum solution | `List` is not imported, which raises `NameError` on Python 3.13 and earlier |
+| [azuredeploy.json](azuredeploy.json) | Azure Resource Manager template | Empty: it declares no resources |
+
+The exercise comments and program output are in Japanese.
+
+## Running the files
+
+Go:
 
 ```bash
 go run test.go
 ```
 
-Inspect the Java exercise and answer files separately when studying the solutions.
+Java (JDK). `-d out` keeps new class files away from the committed ones:
 
+```bash
+javac -encoding UTF-8 -d out Test.java
+java -cp out Test
+```
 
-## Contents
+```bash
+javac -encoding UTF-8 -d out AnswerJava.java
+java -cp out AnswerJava
+```
 
-- [AnswerJava$Student.class](AnswerJava$Student.class)
-- [AnswerJava.class](AnswerJava.class)
-- [AnswerJava.java](AnswerJava.java)
-- [Test.java](Test.java)
-- [azuredeploy.json](azuredeploy.json)
-- [test.go](test.go)
-
-## Detailed documentation
-
-The [Japanese guide](README.ja.md) retains the complete original setup instructions, configuration, examples, project status, and limitations. Supporting documents keep their existing language.
+There is no automated test suite or CI. Check results by comparing each program's output with the expected values it prints.
