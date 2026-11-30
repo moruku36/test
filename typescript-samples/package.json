@@ -1,0 +1,14 @@
+{
+  "name": "typescript-samples",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sample01": "node sample01_basics.ts",
+    "sample02": "node sample02_control_flow.ts",
+    "sample03": "node sample03_type_narrowing.ts",
+    "sample04": "node sample04_interfaces_unions.ts",
+    "sample05": "node sample05_error_handling.ts",
+    "sample06": "node sample06_collections_arrays.ts"
+  }
+}
