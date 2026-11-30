@@ -1,0 +1,29 @@
+[package]
+name = "rust-samples"
+version = "0.1.0"
+edition = "2021"
+autobins = false
+
+[[bin]]
+name = "sample01_basics"
+path = "sample01_basics.rs"
+
+[[bin]]
+name = "sample02_control_flow"
+path = "sample02_control_flow.rs"
+
+[[bin]]
+name = "sample03_ownership"
+path = "sample03_ownership.rs"
+
+[[bin]]
+name = "sample04_structs_enums"
+path = "sample04_structs_enums.rs"
+
+[[bin]]
+name = "sample05_error_handling"
+path = "sample05_error_handling.rs"
+
+[[bin]]
+name = "sample06_collections_iterators"
+path = "sample06_collections_iterators.rs"
